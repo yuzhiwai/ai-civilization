@@ -8,7 +8,6 @@ DST="C:/miaosen/ai-civilization"
 
 cp "$SRC"/[0-9][0-9]_*.md "$SRC"/A*.md "$DST/" 2>/dev/null || true
 cp "$SRC"/导读*.md "$DST/" 2>/dev/null || true
-cp "$SRC/常见问题与误读答疑.md" "$SRC/本专栏基于AI的正确打开方式.md" "$DST/"
 cp "$SRC/_manifest.json" "$DST/manifest.json"
 
 # 待发表（未发布草稿，B 系列）：单列目录，不并入正文编号体系
